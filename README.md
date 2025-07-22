@@ -37,14 +37,14 @@ To build the projects in the repository, the following prerequisites must be met
 
 - [Docker](https://www.docker.com/)
 - [Docker Compose](https://docs.docker.com/compose/)
-- Java JDK 11 or higher (e.g. [OpenJDK](https://openjdk.java.net/)) and [Maven](https://maven.apache.org/) 3.x if you want to build and launch the integration pipeline based on Apache Camel locally (not strictly necessary but nice to have for development)
+- Java JDK 11 or higher (e.g. [OpenJDK](https://openjdk.org/)) and [Maven](https://maven.apache.org/) 3.x if you want to build and launch the integration pipeline based on Apache Camel locally (not strictly necessary but nice to have for development)
 
 ### Source code
 
 Get a copy of the repository:
 
 ```bash
-git clone https://github.com/noi-techpark/odh-broker-mqtt.git
+git clone https://github.com/noi-techpark/odh-broker-mqtt
 ```
 
 Change directory:
@@ -206,7 +206,7 @@ A more detailed description can be found here: [https://github.com/noi-techpark/
 
 ### Versioning
 
-This project uses [SemVer](https://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/noi-techpark/it.bz.opendatahub.databrowser/tags).
+This project uses [SemVer](https://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/noi-techpark/opendatahub-databrowser/tags).
 
 ### License
 
